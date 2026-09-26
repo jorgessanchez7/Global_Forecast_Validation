@@ -7,7 +7,8 @@ from pathlib import Path
 # === Rutas ===
 # Carpeta de trabajo. Cámbiala a donde quieras que vivan los datos.
 # Todo lo demás (data/, logs/, exports/, CSV) cuelga de aquí.
-BASE_DIR = Path(r"C:\Users\jsanchez\Downloads\fews_db")
+#BASE_DIR = Path(r"C:\Users\jsanchez\Downloads\fews_db")
+BASE_DIR = Path(r"G:\My Drive\GEOGLOWS\databases\fews_db")
 
 DATA_DIR = BASE_DIR / "data"
 LOGS_DIR = BASE_DIR / "logs"

@@ -5,7 +5,8 @@ Editar las rutas y parámetros según tu entorno.
 from pathlib import Path
 
 # === Rutas ===
-BASE_DIR = Path(r"C:\Users\jsanchez\Downloads\satma_db")
+#BASE_DIR = Path(r"C:\Users\jsanchez\Downloads\satma_db")
+BASE_DIR = Path(r"G:\My Drive\GEOGLOWS\databases\satma_db")
 DATA_DIR = BASE_DIR / "data"
 LOGS_DIR = BASE_DIR / "logs"
 EXPORT_DIR = BASE_DIR / "exports"
