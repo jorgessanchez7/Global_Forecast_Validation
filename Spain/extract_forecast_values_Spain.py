@@ -28,7 +28,7 @@ longitudes = stations_pd['Lon_GloFAS'].to_list()
 
 for fecha in fechas:
 
-    output_folder = f"D:\\GloFAS_Forecast_2\\{fecha}"
+    output_folder = f"F:\\GloFAS_Forecast_2\\{fecha}"
     original_dir = os.getcwd()
 
     folder_path = os.path.join(base_folder, f"{fecha[0:4]}-{fecha[4:6]}-{fecha[6:8]}")

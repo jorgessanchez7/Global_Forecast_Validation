@@ -5,12 +5,12 @@ from pathlib import Path
 # ==============================
 # Input files
 # ==============================
-rivers_path = Path(r"E:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_with_region.shp")
+rivers_path = Path(r"F:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_with_region.shp")
 
-koppen_path = Path(r"E:\GEOGloWS\Koeppen-Geiger\koppen_geiger\1991_2020\1_km\Koppen_Geiger_Class3.shp")
+koppen_path = Path(r"F:\GEOGloWS\Koeppen-Geiger\koppen_geiger\1991_2020\1_km\Koppen_Geiger_Class3.shp")
 
 # Recomendado: no sobrescribir el original
-output_path = Path(r"E:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_total.shp")
+output_path = Path(r"F:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_total.shp")
 
 # ==============================
 # Read data
@@ -113,7 +113,7 @@ print(output_path)
 # ==============================
 missing = rivers_out[rivers_out["KG_Class3"].isna()].copy()
 
-missing_csv = Path(r"E:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_without_koppen.csv")
+missing_csv = Path(r"F:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_without_koppen.csv")
 
 missing.drop(columns="geometry").to_csv(missing_csv, index=False)
 

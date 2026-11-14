@@ -8,7 +8,7 @@ warnings.filterwarnings("ignore")
 def should_download(file_path):
     return (not os.path.exists(file_path))
 
-def get_glofas_forecast(lat: float, lon: float, fecha: str, base_dir: str = "D:\\GloFAS_Forecast"):
+def get_glofas_forecast(lat: float, lon: float, fecha: str, base_dir: str = "F:\\GloFAS_Forecast"):
     """
     Lee los archivos GloFAS para una latitud, longitud y fecha determinada,
     y devuelve un DataFrame con los pronósticos de todos los ensembles.
@@ -100,11 +100,16 @@ fechas = ['20250731', '20250801', '20250802', '20250803', '20250804', '20250805'
           '20260825', '20260826', '20260827', '20260828', '20260829', '20260830', '20260831', '20260901', '20260902', '20260903',
           '20260904', '20260905', '20260906', '20260907', '20260908', '20260909', '20260910', '20260911', '20260912', '20260913',
           '20260914', '20260915', '20260916', '20260917', '20260918', '20260919', '20260920', '20260921', '20260922', '20260923',
-          '20260924', '20260925']
+          '20260924', '20260925', '20260926', '20260927', '20260928', '20260929', '20260930', '20261001', '20261002', '20261003',
+          '20261004', '20261005', '20261006', '20261007', '20261008', '20261009', '20261010', '20261011', '20261012', '20261013',
+          '20261014', '20261015', '20261016', '20261017', '20261018', '20261019', '20261020', '20261021', '20261022', '20261023',
+          '20261024', '20261025', '20261026', '20261027', '20261028', '20261029', '20261030', '20261031', '20261101', '20261102',
+          '20261103', '20261104', '20261105', '20261106', '20261107', '20261108', '20261109', '20261110', '20261111', '20261112',
+          '20261113']
 
-base_folder = "D:\\GEOGLOWS\\Forecast_Comparison\\Forecast_Values"
+base_folder = "F:\\GEOGloWS\\Forecast_Comparison\\Forecast_Values"
 
-stations_pd = pd.read_csv("D:\\GEOGLOWS\\Forecast_Comparison\\Stations_Comparison_v1.csv")
+stations_pd = pd.read_csv("F:\\GEOGloWS\\Forecast_Comparison\\Stations_Comparison_v1.csv")
 
 latitudes = stations_pd['Lat_GloFAS'].to_list()
 longitudes = stations_pd['Lon_GloFAS'].to_list()

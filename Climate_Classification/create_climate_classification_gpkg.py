@@ -6,8 +6,8 @@ from shapely.geometry import Polygon
 # 1. CONFIGURACIÓN
 # ============================================================
 
-ascii_file = r"E:\GEOGloWS\Koeppen-Geiger\Koeppen-Geiger.txt"
-output_shp = r"E:\GEOGloWS\Koeppen-Geiger\Koeppen-Geiger_regions.shp"
+ascii_file = r"F:\GEOGloWS\Koeppen-Geiger\Koeppen-Geiger.txt"
+output_shp = r"F:\GEOGloWS\Koeppen-Geiger\Koeppen-Geiger_regions.shp"
 cls_col = "Cls"
 
 

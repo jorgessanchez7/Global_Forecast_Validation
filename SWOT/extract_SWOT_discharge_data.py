@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 from netCDF4 import Dataset
 
-ds = Dataset(r"E:\SWOT\Discharge\03\af_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc")
+ds = Dataset(r"F:\SWOT\Discharge\03\af_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc")
 all_reach_ids = ds['reaches']['reach_id'][:]
 #print(ds)
 #ds.groups['consensus']
@@ -13,7 +13,7 @@ all_reach_ids = ds['reaches']['reach_id'][:]
 #ds.groups['reaches']['reach_id'][:]
 
 
-stations_uganda = pd.read_csv(r"E:\GEOGloWS\SWOT_Intersection\Uganda_SWORD_reaches_total.csv", index_col=0)
+stations_uganda = pd.read_csv(r"F:\GEOGloWS\SWOT_Intersection\Uganda_SWORD_reaches_total.csv", index_col=0)
 
 swot_ids = stations_uganda['reach_id'].to_list()
 

@@ -22,5 +22,5 @@ for year in years:
         "download_format": "unarchived"
     }
     client = cdsapi.Client()
-    target = f"D:\\GloFAS_Retrospective\\{year}.nc"
+    target = f"F:\\GloFAS_Retrospective\\{year}.nc"
     client.retrieve(dataset, request, target=str(target))

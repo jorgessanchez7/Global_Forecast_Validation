@@ -9,8 +9,8 @@ STATIONS_CSV = r"G:\My Drive\Personal_Files\Post_Doc\Hydroweb\Hydroweb_Stations_
 DIR_OP = r"C:\Users\jsanchez\Documents\github\Global_Forecast_Validation\Hydroweb\hydroweb_download\HYDROWEB_RIVERS_OPE\HYDROWEB_RIVERS_OPE"
 DIR_RESEARCH = r"C:\Users\jsanchez\Documents\github\Global_Forecast_Validation\Hydroweb\hydroweb_download\HYDROWEB_RIVERS_RESEARCH\HYDROWEB_RIVERS_RESEARCH"
 
-FALLBACK_DIR = r"E:\GEOGloWS\04_Observed_Satellite_Water_Levels\Hydroweb"
-OUTPUT_DIR = r"E:\GEOGloWS\04_Observed_Satellite_Water_Levels\Hydroweb"
+FALLBACK_DIR = r"F:\GEOGloWS\04_Observed_Satellite_Water_Levels\Hydroweb"
+OUTPUT_DIR = r"F:\GEOGloWS\04_Observed_Satellite_Water_Levels\Hydroweb"
 
 # === UTILIDADES BÁSICAS ===
 def ensure_dir(path: str):

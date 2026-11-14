@@ -8,7 +8,7 @@ warnings.filterwarnings("ignore")
 def should_download(file_path):
     return (not os.path.exists(file_path))
 
-def get_glofas_forecast(lat: float, lon: float, fecha: str, base_dir: str = "D:\\GloFAS_Forecast"):
+def get_glofas_forecast(lat: float, lon: float, fecha: str, base_dir: str = "F:\\GloFAS_Forecast"):
     """
     Lee los archivos GloFAS para una latitud, longitud y fecha determinada,
     y devuelve un DataFrame con los pronósticos de todos los ensembles.

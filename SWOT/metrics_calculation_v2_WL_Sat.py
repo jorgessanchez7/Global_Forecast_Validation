@@ -22,7 +22,7 @@ for id, comid, comid2 in zip(IDs, COMIDs, COMID2s):
 
     try:
         # Observed Data
-        df = pd.read_csv('E:\\GEOGloWS\\04_Observed_Satellite_Water_Levels\\SWOT\\{0}.csv'.format(id), index_col=0)
+        df = pd.read_csv('F:\\GEOGloWS\\04_Observed_Satellite_Water_Levels\\SWOT\\{0}.csv'.format(id), index_col=0)
         df[df < 0] = np.nan
         df.index = pd.to_datetime(df.index)
         observed_df = df.groupby(df.index.strftime("%Y-%m-%d")).mean()
@@ -31,7 +31,7 @@ for id, comid, comid2 in zip(IDs, COMIDs, COMID2s):
         observed_df.index = pd.to_datetime(observed_df.index)
     
         # Corrected Data
-        corrected_df = pd.read_csv('E:\\GEOGloWS\\03_Transformed_Data\\swot_v2\\{0}-{1}_WL.csv'.format(id, comid2), index_col=0)
+        corrected_df = pd.read_csv('F:\\GEOGloWS\\03_Transformed_Data\\swot_v2\\{0}-{1}_WL.csv'.format(id, comid2), index_col=0)
         corrected_df.index = pd.to_datetime(corrected_df.index)
         corrected_df.index = corrected_df.index.to_series().dt.strftime("%Y-%m-%d")
         corrected_df.index = pd.to_datetime(corrected_df.index)
@@ -69,4 +69,4 @@ for id, comid, comid2 in zip(IDs, COMIDs, COMID2s):
     except Exception as e:
         print(e)
 
-all_metrics.to_csv('E:\\GEOGloWS\\Error_Metrics\\Metrics\\Metrics_GEOGloWS_v2_WL_SWOT.csv')
+all_metrics.to_csv('F:\\GEOGloWS\\Error_Metrics\\Metrics\\Metrics_GEOGloWS_v2_WL_SWOT.csv')

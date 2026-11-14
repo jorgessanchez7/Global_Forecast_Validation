@@ -8,7 +8,7 @@ from pathlib import Path
 
 # ====== CONFIGURACIÓN ======
 # Carpeta con NetCDF (1 por año; 2025 puede venir en 2 archivos)
-nc_dir = Path(r"D:\GloFAS_Retrospective")
+nc_dir = Path(r"F:\GloFAS_Retrospective")
 # Archivo con puntos (usa tus columnas: Lat_GloFAS, Lon_GloFAS)
 points_path = Path(r"G:\My Drive\GEOGLOWS\Forecast_Comparison\Stations_Comparison_v1.csv")  # <-- cambia a tu ruta real
 points_sep = ","  # usa "\t" si tu tabla está separada por tabulaciones

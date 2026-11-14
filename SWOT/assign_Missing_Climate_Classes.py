@@ -5,13 +5,13 @@ from pathlib import Path
 # ==============================
 # Inputs
 # ==============================
-rivers_path = Path(r"E:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_with_region_koppen.shp")
+rivers_path = Path(r"F:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_with_region_koppen.shp")
 
-koppen_11km_path = Path(r"E:\GEOGloWS\Koeppen-Geiger\koppen_geiger\1991_2020\11_km\Koppen_Geiger_Class3.shp")
+koppen_11km_path = Path(r"F:\GEOGloWS\Koeppen-Geiger\koppen_geiger\1991_2020\11_km\Koppen_Geiger_Class3.shp")
 
-output_path = Path(r"E:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_with_region_koppen_filled.shp")
+output_path = Path(r"F:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_with_region_koppen_filled.shp")
 
-missing_csv = Path(r"E:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_without_koppen_after_11km.csv")
+missing_csv = Path(r"F:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_without_koppen_after_11km.csv")
 
 # ==============================
 # Read data

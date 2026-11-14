@@ -18,10 +18,10 @@ plt.rcParams['text.latex.preamble'] = r'\usepackage{amsmath}'
 # -----------------------------
 # ARCHIVOS DE ENTRADA Y SALIDA
 # -----------------------------
-csv_path = r"E:\GEOGloWS\Error_Metrics\Metrics\Metrics_GEOGloWS_v2_WL_SWOT.csv"
-shp_path = r"E:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_total.shp"
-out_png = r"E:\GEOGloWS\Error_Metrics\Maps\Metrics_GEOGloWS_v2_WL_SWOT.png"
-out_pdf = r"E:\GEOGloWS\Error_Metrics\Maps\Metrics_GEOGloWS_v2_WL_SWOT.pdf"
+csv_path = r"F:\GEOGloWS\Error_Metrics\Metrics\Metrics_GEOGloWS_v2_WL_SWOT.csv"
+shp_path = r"F:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_total.shp"
+out_png = r"F:\GEOGloWS\Error_Metrics\Maps\Metrics_GEOGloWS_v2_WL_SWOT.png"
+out_pdf = r"F:\GEOGloWS\Error_Metrics\Maps\Metrics_GEOGloWS_v2_WL_SWOT.pdf"
 
 # -----------------------------
 # LECTURA DE DATOS

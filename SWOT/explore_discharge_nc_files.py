@@ -4,12 +4,12 @@ from netCDF4 import Dataset
 
 # Archivos SWOT/SWORD
 files = {
-    "af": r"E:\SWOT\Discharge\af_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
-    "as": r"E:\SWOT\Discharge\as_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
-    "eu": r"E:\SWOT\Discharge\eu_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
-    "na": r"E:\SWOT\Discharge\na_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
-    "oc": r"E:\SWOT\Discharge\oc_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
-    "sa": r"E:\SWOT\Discharge\sa_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "af": r"F:\SWOT\Discharge\af_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "as": r"F:\SWOT\Discharge\as_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "eu": r"F:\SWOT\Discharge\eu_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "na": r"F:\SWOT\Discharge\na_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "oc": r"F:\SWOT\Discharge\oc_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "sa": r"F:\SWOT\Discharge\sa_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
 }
 
 # Leer reach_id de cada archivo
@@ -58,11 +58,11 @@ print(overlap_df)
 
 # Guardar resultados
 overlap_df.to_csv(
-    r"E:\SWOT\Discharge\swot_reach_id_pairwise_overlaps.csv",
+    r"F:\SWOT\Discharge\swot_reach_id_pairwise_overlaps.csv",
     index=False
 )
 
 summary.to_csv(
-    r"E:\SWOT\Discharge\swot_reach_id_counts_by_region.csv",
+    r"F:\SWOT\Discharge\swot_reach_id_counts_by_region.csv",
     index=False
 )

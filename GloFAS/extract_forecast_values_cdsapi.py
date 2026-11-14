@@ -10,7 +10,7 @@ dia = '10'
 
 fecha = '{0}{1}{2}'.format(anio, mes, dia)
 
-nc_file_ini = 'D:\\GloFAS_Forecast\\{0}\\data_0.nc'.format(fecha)
+nc_file_ini = 'F:\\GloFAS_Forecast\\{0}\\data_0.nc'.format(fecha)
 dataset_ini = xr.open_dataset(nc_file_ini, autoclose=True)
 qout_datasets_ini = dataset_ini.sel(longitude= longi, method='nearest').sel(latitude= lati, method='nearest').dis24
 time_dataset_ini = qout_datasets_ini.valid_time
@@ -20,8 +20,8 @@ ini_df = pd.DataFrame(qout_datasets_ini, index=time_dataset_ini, columns=['Strea
 print(ini_df)
 
 files = [
-    "D:\\GloFAS_Forecast\\{0}\\data_0.nc".format(fecha),
-    "D:\\GloFAS_Forecast\\{0}\\data_1.nc".format (fecha)
+    "F:\\GloFAS_Forecast\\{0}\\data_0.nc".format(fecha),
+    "F:\\GloFAS_Forecast\\{0}\\data_1.nc".format (fecha)
 ]
 
 forecast_df = pd.DataFrame()

@@ -38,14 +38,14 @@ for id, name, comid, comid2, latitude, longitude, folder, source, country_name i
         observed_df.index = pd.to_datetime(observed_df.index)
     
         # Simulated Data
-        simulated_df = pd.read_csv('E:\\GEOGloWS\\01_Simulated_Values\\v1\\{}.csv'.format(comid), index_col=0)
+        simulated_df = pd.read_csv('F:\\GEOGloWS\\01_Simulated_Values\\v1\\{}.csv'.format(comid), index_col=0)
         simulated_df[simulated_df < 0] = 0
         simulated_df.index = pd.to_datetime(simulated_df.index)
         simulated_df.index = simulated_df.index.to_series().dt.strftime("%Y-%m-%d")
         simulated_df.index = pd.to_datetime(simulated_df.index)
     
         # Corrected Data
-        corrected_df = pd.read_csv('E:\\GEOGloWS\\02_Corrected_Data\\v1\\{0}-{1}_Q.csv'.format(id, comid), index_col=0)
+        corrected_df = pd.read_csv('F:\\GEOGloWS\\02_Corrected_Data\\v1\\{0}-{1}_Q.csv'.format(id, comid), index_col=0)
         corrected_df[corrected_df < 0] = 0
         corrected_df.index = pd.to_datetime(corrected_df.index)
         corrected_df.index = corrected_df.index.to_series().dt.strftime("%Y-%m-%d")
@@ -114,4 +114,4 @@ for id, name, comid, comid2, latitude, longitude, folder, source, country_name i
     except Exception as e:
         print(e)
 
-all_metrics.to_csv('E:\\GEOGloWS\\Error_Metrics\\Metrics\\Metrics_GEOGloWS_v1_Q.csv')
+all_metrics.to_csv('F:\\GEOGloWS\\Error_Metrics\\Metrics\\Metrics_GEOGloWS_v1_Q.csv')

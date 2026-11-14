@@ -7,8 +7,8 @@ import geopandas as gpd
 # 1. CONFIGURACIÓN
 # ============================================================
 
-kmz_path = r"E:\GEOGloWS\Koeppen-Geiger\Global_1986-2010_KG_5m.kmz"   # <-- tu KMZ
-output_shp = r"E:\GEOGloWS\Koeppen-Geiger\Koeppen-Geiger.shp"  # <-- shapefile de salida
+kmz_path = r"F:\GEOGloWS\Koeppen-Geiger\Global_1986-2010_KG_5m.kmz"   # <-- tu KMZ
+output_shp = r"F:\GEOGloWS\Koeppen-Geiger\Koeppen-Geiger.shp"  # <-- shapefile de salida
 
 
 # ============================================================

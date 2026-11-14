@@ -26,4 +26,4 @@ for id, name, comid in zip(IDs, Names, COMIDs):
 	simulated_df.index = simulated_df.index.to_series().dt.strftime("%Y-%m-%d")
 	simulated_df.index = pd.to_datetime(simulated_df.index)
 
-	simulated_df.to_csv('E:\\GEOGloWS\\01_Simulated_Values\\v2\\{}.csv'.format(comid))
+	simulated_df.to_csv('F:\\GEOGloWS\\01_Simulated_Values\\v2\\{}.csv'.format(comid))

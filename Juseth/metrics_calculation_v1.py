@@ -42,7 +42,7 @@ for id, name, comid, comid2, latitude, longitude, folder, source in zip(IDs, Nam
 
     try:
         # Observed Data (GEOGLOWS v1 Original)
-        observed_df = pd.read_csv('E:\\GEOGloWS\\01_Simulated_Values\\v1\\{}.csv'.format(comid), index_col=0)
+        observed_df = pd.read_csv('F:\\GEOGloWS\\01_Simulated_Values\\v1\\{}.csv'.format(comid), index_col=0)
         observed_df[observed_df < 0] = 0
         observed_df.index = pd.to_datetime(observed_df.index)
         observed_df.index = observed_df.index.to_series().dt.strftime("%Y-%m-%d")

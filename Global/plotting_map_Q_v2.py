@@ -8,7 +8,7 @@ import cartopy.feature as cfeature
 from cartopy.io.img_tiles import OSM
 import matplotlib.patches as mpatches
 
-stations_df = pd.read_csv('E:\\GEOGloWS\\Error_Metrics\\Metrics\\Metrics_GEOGloWS_v2_Q.csv')
+stations_df = pd.read_csv('F:\\GEOGloWS\\Error_Metrics\\Metrics\\Metrics_GEOGloWS_v2_Q.csv')
 
 # Example station data (longitudes, latitudes, and KGE values)
 lons = stations_df['Longitude'].to_list()
@@ -138,10 +138,10 @@ north_arrow_location = find_north_arrow_location(ax)
 
 plt.legend(title=r'$\textbf{KGE Categories}$', loc='lower left', fontsize=8)
 
-#plt.savefig('E:\\GEOGloWS\\Error_Metrics\\Maps\\Metrics_GEOGLOWS_v2_Q.png', dpi=400, bbox_inches='tight', pad_inches=0)
-#plt.savefig('E:\\GEOGloWS\\Error_Metrics\\Maps\\Metrics_GEOGLOWS_v2_Q.pdf', format='pdf', dpi=400, bbox_inches='tight', pad_inches=0)
+#plt.savefig('F:\\GEOGloWS\\Error_Metrics\\Maps\\Metrics_GEOGLOWS_v2_Q.png', dpi=400, bbox_inches='tight', pad_inches=0)
+#plt.savefig('F:\\GEOGloWS\\Error_Metrics\\Maps\\Metrics_GEOGLOWS_v2_Q.pdf', format='pdf', dpi=400, bbox_inches='tight', pad_inches=0)
 
-#plt.savefig('E:\\GEOGloWS\\Error_Metrics\\Maps\\Metrics_GEOGLOWS_v2_Q_bc.png', dpi=400, bbox_inches='tight', pad_inches=0)
-plt.savefig('E:\\GEOGloWS\\Error_Metrics\\Maps\\Metrics_GEOGLOWS_v2_Q_bc.pdf', format='pdf', dpi=400, bbox_inches='tight', pad_inches=0)
+#plt.savefig('F:\\GEOGloWS\\Error_Metrics\\Maps\\Metrics_GEOGLOWS_v2_Q_bc.png', dpi=400, bbox_inches='tight', pad_inches=0)
+plt.savefig('F:\\GEOGloWS\\Error_Metrics\\Maps\\Metrics_GEOGLOWS_v2_Q_bc.pdf', format='pdf', dpi=400, bbox_inches='tight', pad_inches=0)
 
 #plt.show()

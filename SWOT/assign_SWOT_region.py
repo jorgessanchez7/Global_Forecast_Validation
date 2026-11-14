@@ -6,12 +6,12 @@ from netCDF4 import Dataset
 # Archivos NetCDF por región
 # ==============================
 files = {
-    "af": r"E:\SWOT\Discharge\af_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
-    "as": r"E:\SWOT\Discharge\as_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
-    "eu": r"E:\SWOT\Discharge\eu_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
-    "na": r"E:\SWOT\Discharge\na_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
-    "oc": r"E:\SWOT\Discharge\oc_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
-    "sa": r"E:\SWOT\Discharge\sa_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "af": r"F:\SWOT\Discharge\af_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "as": r"F:\SWOT\Discharge\as_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "eu": r"F:\SWOT\Discharge\eu_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "na": r"F:\SWOT\Discharge\na_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "oc": r"F:\SWOT\Discharge\oc_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
+    "sa": r"F:\SWOT\Discharge\sa_sword_v16_SOS_results_unconstrained_20230502T204408_20250502T204408_20251219T163700.nc",
 }
 
 # ==============================
@@ -33,7 +33,7 @@ print(f"\nTotal reach_ids únicos: {len(reach_to_region)}")
 # ==============================
 # Leer shapefile
 # ==============================
-shp_path = r"E:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_total.shp"
+shp_path = r"F:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_total.shp"
 gdf = gpd.read_file(shp_path)
 
 # Asegurar tipo consistente
@@ -55,7 +55,7 @@ gdf["SWOTRegion"] = gdf["SWOTRegion"].astype(object)
 # ==============================
 # Guardar shapefile
 # ==============================
-output_shp = r"E:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_with_region.shp"
+output_shp = r"F:\GEOGloWS\SWOT_Intersection\world_SWORD_reaches_with_region.shp"
 gdf.to_file(output_shp)
 
 print(f"\nShapefile guardado en:\n{output_shp}")
@@ -68,7 +68,7 @@ missing = gdf[gdf["SWOTRegion"].isna()].copy()
 print(f"\nReach_ids sin región: {len(missing)}")
 
 # Guardar CSV
-missing_csv = r"E:\GEOGloWS\SWOT_Intersection\reach_ids_without_region.csv"
+missing_csv = r"F:\GEOGloWS\SWOT_Intersection\reach_ids_without_region.csv"
 missing[["reach_id"]].to_csv(missing_csv, index=False)
 
 print(f"CSV de faltantes guardado en:\n{missing_csv}")
